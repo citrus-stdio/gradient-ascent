@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://b3j4gilq0gxns"]
+
+[ext_resource type="PackedScene" uid="uid://2sgg405u0qrw" path="res://Untitled.glb" id="1_qe0lg"]
+[ext_resource type="Script" uid="uid://cu2nlrpqp4wns" path="res://arrow.gd" id="2_2ndhl"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2q4eq"]
+transparency = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_4f32i"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6mi44"]
+transparency = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+
+[node name="arrow" unique_id=342966790 instance=ExtResource("1_qe0lg")]
+script = ExtResource("2_2ndhl")
+
+[node name="Cone" parent="." index="0" unique_id=772533706]
+transform = Transform3D(1, 0, 0, 0, -4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0)
+surface_material_override/0 = SubResource("StandardMaterial3D_2q4eq")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." index="1" unique_id=1974173637]
+transform = Transform3D(1, 0, 0, 0, -4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0)
+mesh = SubResource("CylinderMesh_4f32i")
+surface_material_override/0 = SubResource("StandardMaterial3D_6mi44")

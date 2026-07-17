@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bbrtqbmm6abuy"]
+
+[ext_resource type="Script" uid="uid://clvq03b0gjial" path="res://node_3d.gd" id="1_a202f"]
+[ext_resource type="PackedScene" uid="uid://brbmywu8ao8rq" path="res://graph.tscn" id="2_noarx"]
+[ext_resource type="PackedScene" uid="uid://bv3tp5jh347fu" path="res://gradient_path.tscn" id="3_a0tk4"]
+[ext_resource type="PackedScene" uid="uid://bslajkf7fiop4" path="res://nucleus.tscn" id="4_r3fl7"]
+[ext_resource type="PackedScene" uid="uid://biru1g6rwknd6" path="res://gradient_path_3d.tscn" id="5_jka67"]
+[ext_resource type="PackedScene" uid="uid://bwy1l4sjam1el" path="res://array_display.tscn" id="6_i5arm"]
+
+[node name="Node3D" type="Node3D" unique_id=1916949104]
+script = ExtResource("1_a202f")
+
+[node name="graph" parent="." unique_id=1660418311 instance=ExtResource("2_noarx")]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1107421048]
+transform = Transform3D(-4.3711385e-08, 0, -1, 0, 1, 0, 0.99999994, 0, -4.371139e-08, -17, -6, -14)
+
+[node name="point" type="Node3D" parent="." unique_id=1062566500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 0)
+
+[node name="point_arr" type="Node3D" parent="." unique_id=1046433350]
+
+[node name="arrow_arr" type="Node3D" parent="." unique_id=1164999678]
+
+[node name="gradient_path" parent="." unique_id=466714539 instance=ExtResource("3_a0tk4")]
+
+[node name="nucleus" parent="." unique_id=1262881533 instance=ExtResource("4_r3fl7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="gradient_path_3d" parent="." unique_id=103596714 instance=ExtResource("5_jka67")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=694289402]
+
+[node name="array_display" parent="CanvasLayer" unique_id=1813224311 instance=ExtResource("6_i5arm")]

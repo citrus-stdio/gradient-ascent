@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c8khblkteq3nn"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_cg8bd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qc80o"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(0.30588236, 0.65882355, 0.87058824, 1)
+
+[node name="blueline" type="MeshInstance3D" unique_id=1428384205]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("CylinderMesh_cg8bd")
+surface_material_override/0 = SubResource("StandardMaterial3D_qc80o")

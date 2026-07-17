@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://brbmywu8ao8rq"]
+
+[ext_resource type="Script" uid="uid://b3qp678dlmjfg" path="res://graph.gd" id="1_41hjn"]
+
+[node name="graph" type="MeshInstance3D" unique_id=2005914923]
+script = ExtResource("1_41hjn")

@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bwy1l4sjam1el"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_lmf68"]
+font_size = 10
+
+[node name="array_display" type="Control" unique_id=1813224311]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="current_array" type="Label" parent="." unique_id=781143556]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -389.0
+offset_top = 15.0
+offset_right = -15.0
+offset_bottom = 269.0
+grow_horizontal = 0
+label_settings = SubResource("LabelSettings_lmf68")
+horizontal_alignment = 2
+autowrap_mode = 3
+
+[node name="highscore" type="Label" parent="." unique_id=1934559984]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 9.0
+offset_right = 194.0
+offset_bottom = 154.0

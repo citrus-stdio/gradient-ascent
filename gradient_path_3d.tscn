@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://biru1g6rwknd6"]
+
+[ext_resource type="Script" uid="uid://d27qmtcrycpd0" path="res://gradient_path_3d.gd" id="1_du1sk"]
+
+[node name="gradient_path_3d" type="Node3D" unique_id=103596714]
+script = ExtResource("1_du1sk")
+
+[node name="arrow_arr" type="Node3D" parent="." unique_id=916688193]
+
+[node name="point_arr" type="Node3D" parent="." unique_id=755022680]

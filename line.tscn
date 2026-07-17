@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://yaicjtmjae0d"]
+
+[sub_resource type="TubeTrailMesh" id="TubeTrailMesh_yf8mb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yf8mb"]
+shading_mode = 0
+
+[node name="line" type="MeshInstance3D" unique_id=675448968]
+mesh = SubResource("TubeTrailMesh_yf8mb")
+surface_material_override/0 = SubResource("StandardMaterial3D_yf8mb")
